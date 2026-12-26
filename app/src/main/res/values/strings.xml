@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WAScope Mobile</string>
+    <string name="accessibility_service_description">Detects when WhatsApp is open so WAScope can activate its user-requested visual filtering feature. It does not read message content.</string>
+</resources>
